@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Update AsyncTCP to 3.6.1 (ESP32 boards). Built for ESP32, ESP32-S3, ESP8266, Uno and Mega; unit tests pass.
+
 ## 3.1.0
 
 ### Added
